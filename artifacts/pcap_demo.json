@@ -1,0 +1,18 @@
+{
+ "capture": "unseen_capture.pcap",
+ "packets": 23281,
+ "messages": 19303,
+ "rule_labelled": 19299,
+ "agreement": 0.9996891030623348,
+ "macro_f1_vs_rules": 0.998737076175274,
+ "note": "model trained on all six simulated vendors (seeds 11-13); this tests the pcap file path and generalisation to unseen sessions, NOT unseen vendors",
+ "agreement_by_rule_set": {
+  "modbus_umas": 1.0,
+  "slmp_3e": 0.9995593743115223,
+  "dnp3": 0.9989451476793249,
+  "omron_fins": 1.0,
+  "s7comm": 0.9990909090909091,
+  "enip_cip": 1.0,
+  "enip_implicit_io": 1.0
+ }
+}

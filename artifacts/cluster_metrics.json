@@ -1,0 +1,2487 @@
+{
+ "config": {
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "scenarios": 40,
+  "sweep": [
+   5,
+   15,
+   50,
+   150
+  ],
+  "vendor": "schneider_umas"
+ },
+ "C1": {
+  "seed_11": {
+   "n_transactions": 10735,
+   "n_sessions": 40,
+   "type_counts": {
+    "session_setup": 229,
+    "authentication": 22,
+    "polling": 8999,
+    "logic_download": 1288,
+    "io_transfer": 197
+   },
+   "fc_counts": {
+    "90": 2747,
+    "43": 4,
+    "3": 7385,
+    "16": 90,
+    "6": 56,
+    "100": 453
+   },
+   "mcs_5": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10735,
+     "n_clusters": 338,
+     "noise_frac": 0.1491,
+     "ari": 0.0304,
+     "homogeneity": 0.9719,
+     "completeness": 0.1209,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.9203
+    },
+    "merged": {
+     "n": 10735,
+     "n_clusters": 19,
+     "noise_frac": 0.1491,
+     "ari": 0.3667,
+     "homogeneity": 0.9719,
+     "completeness": 0.3896,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.9203
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.8636363636363636,
+      "in_noise": 0.13636363636363635,
+      "absorbed": 0.0,
+      "clusters": 2
+     },
+     "io_transfer": {
+      "n": 197,
+      "own_cluster": 0.9441624365482234,
+      "in_noise": 0.05583756345177665,
+      "absorbed": 0.0,
+      "clusters": 5
+     },
+     "logic_download": {
+      "n": 1288,
+      "own_cluster": 0.9945652173913043,
+      "in_noise": 0.005434782608695652,
+      "absorbed": 2.42861286636753e-17,
+      "clusters": 7
+     },
+     "polling": {
+      "n": 8999,
+      "own_cluster": 0.8250916768529837,
+      "in_noise": 0.17490832314701635,
+      "absorbed": 0.0,
+      "clusters": 316
+     },
+     "session_setup": {
+      "n": 229,
+      "own_cluster": 0.9737991266375546,
+      "in_noise": 0.026200873362445413,
+      "absorbed": 0.0,
+      "clusters": 8
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 27,
+      "in_noise": 0.4074074074074074,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 139,
+      "in_noise": 0.02877697841726619,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2747,
+      "in_noise": 0.06661812886785584,
+      "in_noise_or_small": 0.4641427011285038
+     },
+     "scattered read (FC 100)": {
+      "n": 453,
+      "in_noise": 0.24061810154525387,
+      "in_noise_or_small": 1.0
+     },
+     "routine reads (FC 1-4)": {
+      "n": 7365,
+      "in_noise": 0.17515274949083504,
+      "in_noise_or_small": 0.7679565512559403
+     }
+    }
+   },
+   "mcs_15": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10735,
+     "n_clusters": 80,
+     "noise_frac": 0.2106,
+     "ari": 0.0433,
+     "homogeneity": 0.9088,
+     "completeness": 0.1439,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.7035
+    },
+    "merged": {
+     "n": 10735,
+     "n_clusters": 10,
+     "noise_frac": 0.2106,
+     "ari": 0.3195,
+     "homogeneity": 0.9088,
+     "completeness": 0.3668,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.7035
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 197,
+      "own_cluster": 0.9543147208121827,
+      "in_noise": 0.04568527918781726,
+      "absorbed": 2.7755575615628914e-17,
+      "clusters": 3
+     },
+     "logic_download": {
+      "n": 1288,
+      "own_cluster": 0.9728260869565217,
+      "in_noise": 0.02717391304347826,
+      "absorbed": 1.0408340855860843e-17,
+      "clusters": 2
+     },
+     "polling": {
+      "n": 8999,
+      "own_cluster": 0.7604178242026892,
+      "in_noise": 0.2395821757973108,
+      "absorbed": 0.0,
+      "clusters": 73
+     },
+     "session_setup": {
+      "n": 229,
+      "own_cluster": 0.8296943231441049,
+      "in_noise": 0.1703056768558952,
+      "absorbed": 0.0,
+      "clusters": 2
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 27,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 139,
+      "in_noise": 0.007194244604316547,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2747,
+      "in_noise": 0.14415726246814706,
+      "in_noise_or_small": 0.41208591190389515
+     },
+     "scattered read (FC 100)": {
+      "n": 453,
+      "in_noise": 0.1390728476821192,
+      "in_noise_or_small": 0.6181015452538632
+     },
+     "routine reads (FC 1-4)": {
+      "n": 7365,
+      "in_noise": 0.24032586558044808,
+      "in_noise_or_small": 0.4856754921928038
+     }
+    }
+   },
+   "mcs_50": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10735,
+     "n_clusters": 6,
+     "noise_frac": 0.0272,
+     "ari": 0.5598,
+     "homogeneity": 0.9356,
+     "completeness": 0.4978,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.5955
+    },
+    "merged": {
+     "n": 10735,
+     "n_clusters": 6,
+     "noise_frac": 0.0272,
+     "ari": 0.5598,
+     "homogeneity": 0.9356,
+     "completeness": 0.4978,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.5955
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 197,
+      "own_cluster": 0.26903553299492383,
+      "in_noise": 0.7309644670050761,
+      "absorbed": 0.0,
+      "clusters": 1
+     },
+     "logic_download": {
+      "n": 1288,
+      "own_cluster": 0.9642857142857143,
+      "in_noise": 0.03571428571428571,
+      "absorbed": 0.0,
+      "clusters": 1
+     },
+     "polling": {
+      "n": 8999,
+      "own_cluster": 0.9975552839204356,
+      "in_noise": 0.002444716079564396,
+      "absorbed": 2.8189256484623115e-17,
+      "clusters": 3
+     },
+     "session_setup": {
+      "n": 229,
+      "own_cluster": 0.7467248908296943,
+      "in_noise": 0.25327510917030566,
+      "absorbed": 5.551115123125783e-17,
+      "clusters": 1
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 27,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 139,
+      "in_noise": 0.6187050359712231,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2747,
+      "in_noise": 0.06370586093920641,
+      "in_noise_or_small": 0.06370586093920641
+     },
+     "scattered read (FC 100)": {
+      "n": 453,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     },
+     "routine reads (FC 1-4)": {
+      "n": 7365,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     }
+    }
+   },
+   "mcs_150": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10735,
+     "n_clusters": 4,
+     "noise_frac": 0.0329,
+     "ari": 0.5517,
+     "homogeneity": 0.8473,
+     "completeness": 0.4777,
+     "purity_clustered": 0.9843,
+     "macro_absorbed": 0.1424,
+     "macro_own_cluster": 0.3924
+    },
+    "merged": {
+     "n": 10735,
+     "n_clusters": 4,
+     "noise_frac": 0.0329,
+     "ari": 0.5517,
+     "homogeneity": 0.8473,
+     "completeness": 0.4777,
+     "purity_clustered": 0.9843,
+     "macro_absorbed": 0.1424,
+     "macro_own_cluster": 0.3924
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 197,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "logic_download": {
+      "n": 1288,
+      "own_cluster": 0.9642857142857143,
+      "in_noise": 0.03571428571428571,
+      "absorbed": 0.0,
+      "clusters": 1
+     },
+     "polling": {
+      "n": 8999,
+      "own_cluster": 0.9975552839204356,
+      "in_noise": 0.002444716079564396,
+      "absorbed": 2.8189256484623115e-17,
+      "clusters": 3
+     },
+     "session_setup": {
+      "n": 229,
+      "own_cluster": 0.0,
+      "in_noise": 0.28820960698689957,
+      "absorbed": 0.7117903930131004,
+      "clusters": 0
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 27,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 139,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2747,
+      "in_noise": 0.06661812886785584,
+      "in_noise_or_small": 0.06661812886785584
+     },
+     "scattered read (FC 100)": {
+      "n": 453,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     },
+     "routine reads (FC 1-4)": {
+      "n": 7365,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     }
+    }
+   }
+  },
+  "seed_12": {
+   "n_transactions": 9619,
+   "n_sessions": 40,
+   "type_counts": {
+    "logic_download": 1315,
+    "session_setup": 248,
+    "polling": 7807,
+    "io_transfer": 227,
+    "authentication": 22
+   },
+   "fc_counts": {
+    "90": 2803,
+    "3": 6150,
+    "16": 101,
+    "6": 69,
+    "100": 492,
+    "43": 4
+   },
+   "mcs_5": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 9619,
+     "n_clusters": 486,
+     "noise_frac": 0.1749,
+     "ari": 0.0331,
+     "homogeneity": 0.9134,
+     "completeness": 0.1188,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.9014
+    },
+    "merged": {
+     "n": 9619,
+     "n_clusters": 19,
+     "noise_frac": 0.1749,
+     "ari": 0.3562,
+     "homogeneity": 0.9134,
+     "completeness": 0.3825,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.9014
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.9090909090909091,
+      "in_noise": 0.09090909090909091,
+      "absorbed": 2.7755575615628914e-17,
+      "clusters": 2
+     },
+     "io_transfer": {
+      "n": 227,
+      "own_cluster": 0.9427312775330396,
+      "in_noise": 0.05726872246696035,
+      "absorbed": 0.0,
+      "clusters": 4
+     },
+     "logic_download": {
+      "n": 1315,
+      "own_cluster": 0.9361216730038023,
+      "in_noise": 0.06387832699619772,
+      "absorbed": 0.0,
+      "clusters": 10
+     },
+     "polling": {
+      "n": 7807,
+      "own_cluster": 0.7997950557192264,
+      "in_noise": 0.20020494428077368,
+      "absorbed": 0.0,
+      "clusters": 462
+     },
+     "session_setup": {
+      "n": 248,
+      "own_cluster": 0.9193548387096774,
+      "in_noise": 0.08064516129032258,
+      "absorbed": 4.163336342344337e-17,
+      "clusters": 8
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 23,
+      "in_noise": 0.7391304347826086,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 164,
+      "in_noise": 0.042682926829268296,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2803,
+      "in_noise": 0.1641098822689975,
+      "in_noise_or_small": 0.5426328933285766
+     },
+     "scattered read (FC 100)": {
+      "n": 492,
+      "in_noise": 0.10772357723577236,
+      "in_noise_or_small": 1.0
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6135,
+      "in_noise": 0.1863080684596577,
+      "in_noise_or_small": 0.880358598207009
+     }
+    }
+   },
+   "mcs_15": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 9619,
+     "n_clusters": 66,
+     "noise_frac": 0.1584,
+     "ari": 0.0531,
+     "homogeneity": 0.9094,
+     "completeness": 0.1683,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.7153
+    },
+    "merged": {
+     "n": 9619,
+     "n_clusters": 11,
+     "noise_frac": 0.1584,
+     "ari": 0.3379,
+     "homogeneity": 0.9094,
+     "completeness": 0.3848,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.7153
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 227,
+      "own_cluster": 0.9295154185022027,
+      "in_noise": 0.07048458149779736,
+      "absorbed": 0.0,
+      "clusters": 3
+     },
+     "logic_download": {
+      "n": 1315,
+      "own_cluster": 0.9688212927756654,
+      "in_noise": 0.0311787072243346,
+      "absorbed": 0.0,
+      "clusters": 2
+     },
+     "polling": {
+      "n": 7807,
+      "own_cluster": 0.819392852568208,
+      "in_noise": 0.180607147431792,
+      "absorbed": 0.0,
+      "clusters": 58
+     },
+     "session_setup": {
+      "n": 248,
+      "own_cluster": 0.8588709677419355,
+      "in_noise": 0.14112903225806453,
+      "absorbed": 0.0,
+      "clusters": 3
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 23,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 164,
+      "in_noise": 0.054878048780487805,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2803,
+      "in_noise": 0.033892258294684265,
+      "in_noise_or_small": 0.06849803781662504
+     },
+     "scattered read (FC 100)": {
+      "n": 492,
+      "in_noise": 0.1483739837398374,
+      "in_noise_or_small": 0.6829268292682927
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6135,
+      "in_noise": 0.21548492257538712,
+      "in_noise_or_small": 0.4880195599022005
+     }
+    }
+   },
+   "mcs_50": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 9619,
+     "n_clusters": 30,
+     "noise_frac": 0.316,
+     "ari": 0.084,
+     "homogeneity": 0.7775,
+     "completeness": 0.1904,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.519
+    },
+    "merged": {
+     "n": 9619,
+     "n_clusters": 6,
+     "noise_frac": 0.316,
+     "ari": 0.2279,
+     "homogeneity": 0.7775,
+     "completeness": 0.3318,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.519
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 227,
+      "own_cluster": 0.2555066079295154,
+      "in_noise": 0.7444933920704846,
+      "absorbed": 0.0,
+      "clusters": 1
+     },
+     "logic_download": {
+      "n": 1315,
+      "own_cluster": 0.9589353612167301,
+      "in_noise": 0.04106463878326996,
+      "absorbed": 0.0,
+      "clusters": 1
+     },
+     "polling": {
+      "n": 7807,
+      "own_cluster": 0.6505700012809017,
+      "in_noise": 0.34942999871909824,
+      "absorbed": 5.551115123125783e-17,
+      "clusters": 27
+     },
+     "session_setup": {
+      "n": 248,
+      "own_cluster": 0.7298387096774194,
+      "in_noise": 0.2701612903225806,
+      "absorbed": 0.0,
+      "clusters": 1
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 23,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 164,
+      "in_noise": 0.6463414634146342,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2803,
+      "in_noise": 0.06992508027113807,
+      "in_noise_or_small": 0.06992508027113807
+     },
+     "scattered read (FC 100)": {
+      "n": 492,
+      "in_noise": 0.15447154471544716,
+      "in_noise_or_small": 0.3231707317073171
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6135,
+      "in_noise": 0.42982885085574574,
+      "in_noise_or_small": 0.5100244498777506
+     }
+    }
+   },
+   "mcs_150": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 9619,
+     "n_clusters": 5,
+     "noise_frac": 0.0411,
+     "ari": 0.5435,
+     "homogeneity": 0.9224,
+     "completeness": 0.5056,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.5316
+    },
+    "merged": {
+     "n": 9619,
+     "n_clusters": 5,
+     "noise_frac": 0.0411,
+     "ari": 0.5435,
+     "homogeneity": 0.9224,
+     "completeness": 0.5056,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.5316
+    },
+    "per_type": {
+     "authentication": {
+      "n": 22,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 227,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "logic_download": {
+      "n": 1315,
+      "own_cluster": 0.9589353612167301,
+      "in_noise": 0.04106463878326996,
+      "absorbed": 0.0,
+      "clusters": 1
+     },
+     "polling": {
+      "n": 7807,
+      "own_cluster": 0.9976943768412962,
+      "in_noise": 0.0023056231587037274,
+      "absorbed": 2.3852447794681098e-17,
+      "clusters": 3
+     },
+     "session_setup": {
+      "n": 248,
+      "own_cluster": 0.7016129032258065,
+      "in_noise": 0.29838709677419356,
+      "absorbed": 0.0,
+      "clusters": 1
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 23,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 164,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 4,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 2803,
+      "in_noise": 0.07242240456653586,
+      "in_noise_or_small": 0.07242240456653586
+     },
+     "scattered read (FC 100)": {
+      "n": 492,
+      "in_noise": 0.006097560975609756,
+      "in_noise_or_small": 0.006097560975609756
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6135,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     }
+    }
+   }
+  },
+  "seed_13": {
+   "n_transactions": 10103,
+   "n_sessions": 40,
+   "type_counts": {
+    "session_setup": 419,
+    "authentication": 21,
+    "polling": 8166,
+    "io_transfer": 220,
+    "logic_download": 1277
+   },
+   "fc_counts": {
+    "90": 3108,
+    "3": 6206,
+    "100": 634,
+    "16": 81,
+    "6": 72,
+    "43": 2
+   },
+   "mcs_5": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10103,
+     "n_clusters": 393,
+     "noise_frac": 0.1533,
+     "ari": 0.0321,
+     "homogeneity": 0.9289,
+     "completeness": 0.1295,
+     "purity_clustered": 0.9999,
+     "macro_absorbed": 0.0002,
+     "macro_own_cluster": 0.9046
+    },
+    "merged": {
+     "n": 10103,
+     "n_clusters": 20,
+     "noise_frac": 0.1533,
+     "ari": 0.3348,
+     "homogeneity": 0.9289,
+     "completeness": 0.3865,
+     "purity_clustered": 0.9999,
+     "macro_absorbed": 0.0002,
+     "macro_own_cluster": 0.9046
+    },
+    "per_type": {
+     "authentication": {
+      "n": 21,
+      "own_cluster": 1.0,
+      "in_noise": 0.0,
+      "absorbed": 0.0,
+      "clusters": 2
+     },
+     "io_transfer": {
+      "n": 220,
+      "own_cluster": 0.9136363636363637,
+      "in_noise": 0.08636363636363636,
+      "absorbed": 0.0,
+      "clusters": 7
+     },
+     "logic_download": {
+      "n": 1277,
+      "own_cluster": 0.995301487862177,
+      "in_noise": 0.003915426781519186,
+      "absorbed": 0.000783085356303833,
+      "clusters": 6
+     },
+     "polling": {
+      "n": 8166,
+      "own_cluster": 0.8240264511388685,
+      "in_noise": 0.17597354886113153,
+      "absorbed": 0.0,
+      "clusters": 345
+     },
+     "session_setup": {
+      "n": 419,
+      "own_cluster": 0.7899761336515513,
+      "in_noise": 0.2100238663484487,
+      "absorbed": 2.7755575615628914e-17,
+      "clusters": 33
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 29,
+      "in_noise": 0.6206896551724138,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 145,
+      "in_noise": 0.07586206896551724,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 2,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 3108,
+      "in_noise": 0.09298584298584299,
+      "in_noise_or_small": 0.6052123552123552
+     },
+     "scattered read (FC 100)": {
+      "n": 634,
+      "in_noise": 0.061514195583596214,
+      "in_noise_or_small": 0.5047318611987381
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6188,
+      "in_noise": 0.19279250161603104,
+      "in_noise_or_small": 0.9062702003878474
+     }
+    }
+   },
+   "mcs_15": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10103,
+     "n_clusters": 79,
+     "noise_frac": 0.2173,
+     "ari": 0.0506,
+     "homogeneity": 0.8889,
+     "completeness": 0.1655,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.7117
+    },
+    "merged": {
+     "n": 10103,
+     "n_clusters": 11,
+     "noise_frac": 0.2173,
+     "ari": 0.291,
+     "homogeneity": 0.8889,
+     "completeness": 0.3705,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.7117
+    },
+    "per_type": {
+     "authentication": {
+      "n": 21,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 220,
+      "own_cluster": 0.9636363636363636,
+      "in_noise": 0.03636363636363636,
+      "absorbed": 1.3877787807814457e-17,
+      "clusters": 3
+     },
+     "logic_download": {
+      "n": 1277,
+      "own_cluster": 0.9224745497259201,
+      "in_noise": 0.07752545027407988,
+      "absorbed": 0.0,
+      "clusters": 3
+     },
+     "polling": {
+      "n": 8166,
+      "own_cluster": 0.7509184423218221,
+      "in_noise": 0.2490815576781778,
+      "absorbed": 5.551115123125783e-17,
+      "clusters": 70
+     },
+     "session_setup": {
+      "n": 419,
+      "own_cluster": 0.9212410501193318,
+      "in_noise": 0.07875894988066826,
+      "absorbed": 0.0,
+      "clusters": 3
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 29,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 145,
+      "in_noise": 0.0,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 2,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 3108,
+      "in_noise": 0.14607464607464607,
+      "in_noise_or_small": 0.28603603603603606
+     },
+     "scattered read (FC 100)": {
+      "n": 634,
+      "in_noise": 0.06624605678233439,
+      "in_noise_or_small": 0.43217665615141954
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6188,
+      "in_noise": 0.2700387847446671,
+      "in_noise_or_small": 0.5468648998060762
+     }
+    }
+   },
+   "mcs_50": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10103,
+     "n_clusters": 10,
+     "noise_frac": 0.038,
+     "ari": 0.5045,
+     "homogeneity": 0.9197,
+     "completeness": 0.454,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.6701
+    },
+    "merged": {
+     "n": 10103,
+     "n_clusters": 7,
+     "noise_frac": 0.038,
+     "ari": 0.5072,
+     "homogeneity": 0.9197,
+     "completeness": 0.4773,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.6701
+    },
+    "per_type": {
+     "authentication": {
+      "n": 21,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 220,
+      "own_cluster": 0.5545454545454546,
+      "in_noise": 0.44545454545454544,
+      "absorbed": 0.0,
+      "clusters": 2
+     },
+     "logic_download": {
+      "n": 1277,
+      "own_cluster": 0.971025841816758,
+      "in_noise": 0.028974158183241974,
+      "absorbed": 3.122502256758253e-17,
+      "clusters": 1
+     },
+     "polling": {
+      "n": 8166,
+      "own_cluster": 0.9800391868723978,
+      "in_noise": 0.019960813127602253,
+      "absorbed": 0.0,
+      "clusters": 6
+     },
+     "session_setup": {
+      "n": 419,
+      "own_cluster": 0.8448687350835322,
+      "in_noise": 0.15513126491646778,
+      "absorbed": 0.0,
+      "clusters": 1
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 29,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 145,
+      "in_noise": 0.5448275862068965,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 2,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 3108,
+      "in_noise": 0.045366795366795366,
+      "in_noise_or_small": 0.06338481338481339
+     },
+     "scattered read (FC 100)": {
+      "n": 634,
+      "in_noise": 0.21451104100946372,
+      "in_noise_or_small": 0.4747634069400631
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6188,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     }
+    }
+   },
+   "mcs_150": {
+    "reducer": "pca+codes+guard",
+    "raw": {
+     "n": 10103,
+     "n_clusters": 5,
+     "noise_frac": 0.0368,
+     "ari": 0.5103,
+     "homogeneity": 0.9334,
+     "completeness": 0.5,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.5607
+    },
+    "merged": {
+     "n": 10103,
+     "n_clusters": 5,
+     "noise_frac": 0.0368,
+     "ari": 0.5103,
+     "homogeneity": 0.9334,
+     "completeness": 0.5,
+     "purity_clustered": 1.0,
+     "macro_absorbed": 0.0,
+     "macro_own_cluster": 0.5607
+    },
+    "per_type": {
+     "authentication": {
+      "n": 21,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "io_transfer": {
+      "n": 220,
+      "own_cluster": 0.0,
+      "in_noise": 1.0,
+      "absorbed": 0.0,
+      "clusters": 0
+     },
+     "logic_download": {
+      "n": 1277,
+      "own_cluster": 0.971025841816758,
+      "in_noise": 0.028974158183241974,
+      "absorbed": 3.122502256758253e-17,
+      "clusters": 1
+     },
+     "polling": {
+      "n": 8166,
+      "own_cluster": 0.996938525593926,
+      "in_noise": 0.003061474406073965,
+      "absorbed": 0.0,
+      "clusters": 3
+     },
+     "session_setup": {
+      "n": 419,
+      "own_cluster": 0.8353221957040573,
+      "in_noise": 0.16467780429594273,
+      "absorbed": 0.0,
+      "clusters": 1
+     }
+    },
+    "rare": {
+     "exceptions": {
+      "n": 29,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "writes (FC 5/6/15/16)": {
+      "n": 145,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "device id (FC 43)": {
+      "n": 2,
+      "in_noise": 1.0,
+      "in_noise_or_small": 1.0
+     },
+     "UMAS engineering": {
+      "n": 3108,
+      "in_noise": 0.06306306306306306,
+      "in_noise_or_small": 0.06306306306306306
+     },
+     "scattered read (FC 100)": {
+      "n": 634,
+      "in_noise": 0.00473186119873817,
+      "in_noise_or_small": 0.00473186119873817
+     },
+     "routine reads (FC 1-4)": {
+      "n": 6188,
+      "in_noise": 0.0,
+      "in_noise_or_small": 0.0
+     }
+    }
+   }
+  }
+ },
+ "example_summary": [
+  {
+   "cluster": -1,
+   "size": 2261,
+   "share": 0.2106,
+   "contents": "read holding regs (78%); UMAS / read variables (13%); scattered read (FC100) (3%)",
+   "address_range": "7-1785",
+   "count_range": "1-125",
+   "median_period_ms": 305.9,
+   "median_resp_ms": 6.32,
+   "exceptions": 27,
+   "umas_errors": 1,
+   "sessions": 40,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 0.954
+  },
+  {
+   "cluster": 5,
+   "size": 11,
+   "share": 0.001,
+   "contents": "UMAS / stop PLC (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": null,
+   "median_resp_ms": 56.77,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 11,
+   "suggested_type": "logic_download",
+   "true_majority": "logic_download",
+   "purity": 1.0
+  },
+  {
+   "cluster": 45,
+   "size": 15,
+   "share": 0.0014,
+   "contents": "read holding regs (100%)",
+   "address_range": "1263-1263",
+   "count_range": "14-14",
+   "median_period_ms": 340.0,
+   "median_resp_ms": 13.69,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 56,
+   "size": 15,
+   "share": 0.0014,
+   "contents": "read holding regs (100%)",
+   "address_range": "54-113",
+   "count_range": "101-116",
+   "median_period_ms": 318.2,
+   "median_resp_ms": 2.96,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 54,
+   "size": 16,
+   "share": 0.0015,
+   "contents": "read holding regs (100%)",
+   "address_range": "201-555",
+   "count_range": "75-83",
+   "median_period_ms": 560.1,
+   "median_resp_ms": 1.03,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 49,
+   "size": 18,
+   "share": 0.0017,
+   "contents": "read holding regs (100%)",
+   "address_range": "1093-1146",
+   "count_range": "42-54",
+   "median_period_ms": 299.7,
+   "median_resp_ms": 1.04,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 69,
+   "size": 19,
+   "share": 0.0018,
+   "contents": "read holding regs (100%)",
+   "address_range": "826-826",
+   "count_range": "106-106",
+   "median_period_ms": 332.6,
+   "median_resp_ms": 31.47,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 10,
+   "size": 19,
+   "share": 0.0018,
+   "contents": "UMAS / release reservation (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": null,
+   "median_resp_ms": 11.41,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 19,
+   "suggested_type": "session_setup",
+   "true_majority": "session_setup",
+   "purity": 1.0
+  },
+  {
+   "cluster": 29,
+   "size": 20,
+   "share": 0.0019,
+   "contents": "UMAS / read variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 212.5,
+   "median_resp_ms": 10.66,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 24,
+   "size": 21,
+   "share": 0.002,
+   "contents": "UMAS / read variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 205.0,
+   "median_resp_ms": 5.95,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 36,
+   "size": 22,
+   "share": 0.002,
+   "contents": "read holding regs (100%)",
+   "address_range": "414-1702",
+   "count_range": "67-73",
+   "median_period_ms": 138.0,
+   "median_resp_ms": 0.52,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 65,
+   "size": 23,
+   "share": 0.0021,
+   "contents": "read holding regs (100%)",
+   "address_range": "857-1048",
+   "count_range": "93-105",
+   "median_period_ms": 212.0,
+   "median_resp_ms": 22.51,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 58,
+   "size": 26,
+   "share": 0.0024,
+   "contents": "read holding regs (100%)",
+   "address_range": "102-102",
+   "count_range": "63-63",
+   "median_period_ms": 197.6,
+   "median_resp_ms": 21.47,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 20,
+   "size": 31,
+   "share": 0.0029,
+   "contents": "UMAS / read variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 514.8,
+   "median_resp_ms": 5.04,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 64,
+   "size": 34,
+   "share": 0.0032,
+   "contents": "read holding regs (100%)",
+   "address_range": "414-414",
+   "count_range": "67-67",
+   "median_period_ms": 139.3,
+   "median_resp_ms": 9.49,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 35,
+   "size": 34,
+   "share": 0.0032,
+   "contents": "read holding regs (100%)",
+   "address_range": "57-612",
+   "count_range": "67-120",
+   "median_period_ms": 132.3,
+   "median_resp_ms": 0.23,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 57,
+   "size": 34,
+   "share": 0.0032,
+   "contents": "read holding regs (100%)",
+   "address_range": "1728-1728",
+   "count_range": "48-48",
+   "median_period_ms": 201.9,
+   "median_resp_ms": 21.22,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 16,
+   "size": 36,
+   "share": 0.0034,
+   "contents": "UMAS / read variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 1014.0,
+   "median_resp_ms": 11.93,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 18,
+   "size": 36,
+   "share": 0.0034,
+   "contents": "UMAS / read variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 216.6,
+   "median_resp_ms": 17.52,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 0,
+   "size": 39,
+   "share": 0.0036,
+   "contents": "scattered read (FC100) (100%)",
+   "address_range": "1171-1171",
+   "count_range": "3-3",
+   "median_period_ms": 213.0,
+   "median_resp_ms": 14.4,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 71,
+   "size": 39,
+   "share": 0.0036,
+   "contents": "read holding regs (100%)",
+   "address_range": "808-1304",
+   "count_range": "54-62",
+   "median_period_ms": 205.3,
+   "median_resp_ms": 19.16,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 3,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 75,
+   "size": 39,
+   "share": 0.0036,
+   "contents": "read holding regs (100%)",
+   "address_range": "54-54",
+   "count_range": "101-101",
+   "median_period_ms": 318.2,
+   "median_resp_ms": 15.08,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 72,
+   "size": 41,
+   "share": 0.0038,
+   "contents": "read holding regs (100%)",
+   "address_range": "680-826",
+   "count_range": "103-106",
+   "median_period_ms": 331.3,
+   "median_resp_ms": 16.18,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 2,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 34,
+   "size": 42,
+   "share": 0.0039,
+   "contents": "read holding regs (100%)",
+   "address_range": "871-871",
+   "count_range": "21-21",
+   "median_period_ms": 1055.2,
+   "median_resp_ms": 7.25,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 1,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 52,
+   "size": 43,
+   "share": 0.004,
+   "contents": "read holding regs (100%)",
+   "address_range": "54-1683",
+   "count_range": "81-106",
+   "median_period_ms": 314.7,
+   "median_resp_ms": 1.03,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 4,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  }
+ ],
+ "example_merged_summary": [
+  {
+   "cluster": -1,
+   "size": 2261,
+   "share": 0.2106,
+   "contents": "read holding regs (78%); UMAS / read variables (13%); scattered read (FC100) (3%)",
+   "address_range": "7-1785",
+   "count_range": "1-125",
+   "median_period_ms": 305.9,
+   "median_resp_ms": 6.32,
+   "exceptions": 27,
+   "umas_errors": 1,
+   "sessions": 40,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 0.954
+  },
+  {
+   "cluster": 9,
+   "size": 11,
+   "share": 0.001,
+   "contents": "UMAS / stop PLC (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": null,
+   "median_resp_ms": 56.77,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 11,
+   "suggested_type": "logic_download",
+   "true_majority": "logic_download",
+   "purity": 1.0
+  },
+  {
+   "cluster": 4,
+   "size": 19,
+   "share": 0.0018,
+   "contents": "UMAS / release reservation (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": null,
+   "median_resp_ms": 11.41,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 19,
+   "suggested_type": "session_setup",
+   "true_majority": "session_setup",
+   "purity": 1.0
+  },
+  {
+   "cluster": 7,
+   "size": 50,
+   "share": 0.0047,
+   "contents": "UMAS / write variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 5164.1,
+   "median_resp_ms": 9.01,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 18,
+   "suggested_type": "io_transfer",
+   "true_majority": "io_transfer",
+   "purity": 1.0
+  },
+  {
+   "cluster": 3,
+   "size": 55,
+   "share": 0.0051,
+   "contents": "write single reg (100%)",
+   "address_range": "42-1779",
+   "count_range": "1-1",
+   "median_period_ms": null,
+   "median_resp_ms": 11.17,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 18,
+   "suggested_type": "io_transfer",
+   "true_majority": "io_transfer",
+   "purity": 1.0
+  },
+  {
+   "cluster": 1,
+   "size": 83,
+   "share": 0.0077,
+   "contents": "write multiple regs (100%)",
+   "address_range": "5-1786",
+   "count_range": "1-120",
+   "median_period_ms": null,
+   "median_resp_ms": 9.72,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 16,
+   "suggested_type": "io_transfer",
+   "true_majority": "io_transfer",
+   "purity": 1.0
+  },
+  {
+   "cluster": 5,
+   "size": 171,
+   "share": 0.0159,
+   "contents": "UMAS / keep-alive (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 3191.7,
+   "median_resp_ms": 11.83,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 20,
+   "suggested_type": "session_setup",
+   "true_majority": "session_setup",
+   "purity": 1.0
+  },
+  {
+   "cluster": 0,
+   "size": 390,
+   "share": 0.0363,
+   "contents": "scattered read (FC100) (100%)",
+   "address_range": "26-1171",
+   "count_range": "3-20",
+   "median_period_ms": 569.3,
+   "median_resp_ms": 6.92,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 5,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 6,
+   "size": 858,
+   "share": 0.0799,
+   "contents": "UMAS / read variables (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 242.0,
+   "median_resp_ms": 11.24,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 20,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  },
+  {
+   "cluster": 8,
+   "size": 1242,
+   "share": 0.1157,
+   "contents": "UMAS / upload block (PC->PLC) (100%)",
+   "address_range": "",
+   "count_range": "",
+   "median_period_ms": 11.8,
+   "median_resp_ms": 10.01,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 11,
+   "suggested_type": "logic_download",
+   "true_majority": "logic_download",
+   "purity": 1.0
+  },
+  {
+   "cluster": 2,
+   "size": 5595,
+   "share": 0.5212,
+   "contents": "read holding regs (100%); read holding regs (reply only, request not captured) (0%)",
+   "address_range": "7-1785",
+   "count_range": "2-125",
+   "median_period_ms": 326.0,
+   "median_resp_ms": 10.66,
+   "exceptions": 0,
+   "umas_errors": 0,
+   "sessions": 20,
+   "suggested_type": "polling",
+   "true_majority": "polling",
+   "purity": 1.0
+  }
+ ],
+ "C2": {
+  "no normalisation (raw fields)": {
+   "raw": {
+    "n": 10735,
+    "n_clusters": 98,
+    "noise_frac": 0.0328,
+    "ari": 0.0171,
+    "homogeneity": 0.9027,
+    "completeness": 0.121,
+    "purity_clustered": 0.9945,
+    "macro_absorbed": 0.1131,
+    "macro_own_cluster": 0.6254
+   },
+   "merged": {
+    "n": 10735,
+    "n_clusters": 8,
+    "noise_frac": 0.0328,
+    "ari": 0.5383,
+    "homogeneity": 0.8972,
+    "completeness": 0.4538,
+    "purity_clustered": 0.9945,
+    "macro_absorbed": 0.1131,
+    "macro_own_cluster": 0.6254
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 0.5909090909090909,
+     "absorbed": 0.40909090909090906,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.25888324873096447,
+     "in_noise": 0.5888324873096447,
+     "absorbed": 0.15228426395939088,
+     "clusters": 2
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.9767080745341615,
+     "in_noise": 0.02096273291925466,
+     "absorbed": 0.0023291925465838102,
+     "clusters": 2
+    },
+    "polling": {
+     "n": 8999,
+     "own_cluster": 0.9787754194910545,
+     "in_noise": 0.019557728636515167,
+     "absorbed": 0.0016668518724303229,
+     "clusters": 87
+    },
+    "session_setup": {
+     "n": 229,
+     "own_cluster": 0.9126637554585153,
+     "in_noise": 0.08733624454148471,
+     "absorbed": 0.0,
+     "clusters": 7
+    }
+   },
+   "homogeneity_wrt_session": 0.8480921563905449,
+   "completeness_wrt_type": 0.12099694470899866
+  },
+  "normalised, codes reduced with the rest": {
+   "raw": {
+    "n": 10735,
+    "n_clusters": 62,
+    "noise_frac": 0.2033,
+    "ari": 0.0496,
+    "homogeneity": 0.8757,
+    "completeness": 0.1505,
+    "purity_clustered": 0.9916,
+    "macro_absorbed": 0.077,
+    "macro_own_cluster": 0.6366
+   },
+   "merged": {
+    "n": 10735,
+    "n_clusters": 7,
+    "noise_frac": 0.2033,
+    "ari": 0.2965,
+    "homogeneity": 0.8694,
+    "completeness": 0.3479,
+    "purity_clustered": 0.9916,
+    "macro_absorbed": 0.077,
+    "macro_own_cluster": 0.6366
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 0.8181818181818182,
+     "absorbed": 0.18181818181818177,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.5685279187817259,
+     "in_noise": 0.25380710659898476,
+     "absorbed": 0.17766497461928932,
+     "clusters": 2
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.9627329192546584,
+     "in_noise": 0.011645962732919254,
+     "absorbed": 0.02562111801242232,
+     "clusters": 1
+    },
+    "polling": {
+     "n": 8999,
+     "own_cluster": 0.7697521946882987,
+     "in_noise": 0.2302478053117013,
+     "absorbed": 0.0,
+     "clusters": 57
+    },
+    "session_setup": {
+     "n": 229,
+     "own_cluster": 0.8820960698689956,
+     "in_noise": 0.11790393013100436,
+     "absorbed": 5.551115123125783e-17,
+     "clusters": 2
+    }
+   },
+   "homogeneity_wrt_session": 0.5762473581128842,
+   "completeness_wrt_type": 0.15045316385255442
+  },
+  "program: normalised, codes kept": {
+   "raw": {
+    "n": 10735,
+    "n_clusters": 80,
+    "noise_frac": 0.2106,
+    "ari": 0.0433,
+    "homogeneity": 0.9088,
+    "completeness": 0.1439,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7035
+   },
+   "merged": {
+    "n": 10735,
+    "n_clusters": 10,
+    "noise_frac": 0.2106,
+    "ari": 0.3195,
+    "homogeneity": 0.9088,
+    "completeness": 0.3668,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7035
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 1.0,
+     "absorbed": 0.0,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.9543147208121827,
+     "in_noise": 0.04568527918781726,
+     "absorbed": 2.7755575615628914e-17,
+     "clusters": 3
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.9728260869565217,
+     "in_noise": 0.02717391304347826,
+     "absorbed": 1.0408340855860843e-17,
+     "clusters": 2
+    },
+    "polling": {
+     "n": 8999,
+     "own_cluster": 0.7604178242026892,
+     "in_noise": 0.2395821757973108,
+     "absorbed": 0.0,
+     "clusters": 73
+    },
+    "session_setup": {
+     "n": 229,
+     "own_cluster": 0.8296943231441049,
+     "in_noise": 0.1703056768558952,
+     "absorbed": 0.0,
+     "clusters": 2
+    }
+   },
+   "homogeneity_wrt_session": 0.6396263750945407,
+   "completeness_wrt_type": 0.1439497258642477
+  },
+  "normalised, no address": {
+   "raw": {
+    "n": 10735,
+    "n_clusters": 66,
+    "noise_frac": 0.1884,
+    "ari": 0.0419,
+    "homogeneity": 0.9116,
+    "completeness": 0.1512,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7097
+   },
+   "merged": {
+    "n": 10735,
+    "n_clusters": 10,
+    "noise_frac": 0.1884,
+    "ari": 0.3387,
+    "homogeneity": 0.9116,
+    "completeness": 0.3732,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7097
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 1.0,
+     "absorbed": 0.0,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.9593908629441624,
+     "in_noise": 0.04060913705583756,
+     "absorbed": 1.3877787807814457e-17,
+     "clusters": 3
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.9728260869565217,
+     "in_noise": 0.02717391304347826,
+     "absorbed": 1.0408340855860843e-17,
+     "clusters": 2
+    },
+    "polling": {
+     "n": 8999,
+     "own_cluster": 0.7867540837870874,
+     "in_noise": 0.21324591621291256,
+     "absorbed": 0.0,
+     "clusters": 59
+    },
+    "session_setup": {
+     "n": 229,
+     "own_cluster": 0.8296943231441049,
+     "in_noise": 0.1703056768558952,
+     "absorbed": 0.0,
+     "clusters": 2
+    }
+   },
+   "homogeneity_wrt_session": 0.6112798736352377,
+   "completeness_wrt_type": 0.15122734122957818
+  },
+  "+ raw 16-bit register values": {
+   "raw": {
+    "n": 10735,
+    "n_clusters": 125,
+    "noise_frac": 0.0192,
+    "ari": 0.0168,
+    "homogeneity": 0.9558,
+    "completeness": 0.1222,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7562
+   },
+   "merged": {
+    "n": 10735,
+    "n_clusters": 11,
+    "noise_frac": 0.0192,
+    "ari": 0.543,
+    "homogeneity": 0.9558,
+    "completeness": 0.4773,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7562
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 1.0,
+     "absorbed": 0.0,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.9441624365482234,
+     "in_noise": 0.05583756345177665,
+     "absorbed": 0.0,
+     "clusters": 3
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.9712732919254659,
+     "in_noise": 0.02872670807453416,
+     "absorbed": 0.0,
+     "clusters": 2
+    },
+    "polling": {
+     "n": 8999,
+     "own_cluster": 0.9879986665185021,
+     "in_noise": 0.012001333481497943,
+     "absorbed": 0.0,
+     "clusters": 116
+    },
+    "session_setup": {
+     "n": 229,
+     "own_cluster": 0.8777292576419214,
+     "in_noise": 0.1222707423580786,
+     "absorbed": 0.0,
+     "clusters": 4
+    }
+   },
+   "homogeneity_wrt_session": 0.870393261598161,
+   "completeness_wrt_type": 0.12224948740926997
+  },
+  "+ unit id and IP octets": {
+   "raw": {
+    "n": 10735,
+    "n_clusters": 88,
+    "noise_frac": 0.1356,
+    "ari": 0.027,
+    "homogeneity": 0.9153,
+    "completeness": 0.1356,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7227
+   },
+   "merged": {
+    "n": 10735,
+    "n_clusters": 10,
+    "noise_frac": 0.1356,
+    "ari": 0.3943,
+    "homogeneity": 0.9153,
+    "completeness": 0.3915,
+    "purity_clustered": 1.0,
+    "macro_absorbed": 0.0,
+    "macro_own_cluster": 0.7227
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 1.0,
+     "absorbed": 0.0,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.9644670050761421,
+     "in_noise": 0.03553299492385787,
+     "absorbed": 0.0,
+     "clusters": 3
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.968944099378882,
+     "in_noise": 0.031055900621118012,
+     "absorbed": 0.0,
+     "clusters": 2
+    },
+    "polling": {
+     "n": 8999,
+     "own_cluster": 0.8502055783975997,
+     "in_noise": 0.14979442160240028,
+     "absorbed": 2.7755575615628914e-17,
+     "clusters": 81
+    },
+    "session_setup": {
+     "n": 229,
+     "own_cluster": 0.8296943231441049,
+     "in_noise": 0.1703056768558952,
+     "absorbed": 0.0,
+     "clusters": 2
+    }
+   },
+   "homogeneity_wrt_session": 0.7450786031501033,
+   "completeness_wrt_type": 0.13560042919788212
+  },
+  "protocol-agnostic features (no parsing)": {
+   "raw": {
+    "n": 10739,
+    "n_clusters": 125,
+    "noise_frac": 0.2493,
+    "ari": 0.0534,
+    "homogeneity": 0.8546,
+    "completeness": 0.134,
+    "purity_clustered": 0.9875,
+    "macro_absorbed": 0.1454,
+    "macro_own_cluster": 0.6107
+   },
+   "merged": {
+    "n": 10739,
+    "n_clusters": 125,
+    "noise_frac": 0.2493,
+    "ari": 0.0534,
+    "homogeneity": 0.8546,
+    "completeness": 0.134,
+    "purity_clustered": 0.9875,
+    "macro_absorbed": 0.1454,
+    "macro_own_cluster": 0.6107
+   },
+   "per_type": {
+    "authentication": {
+     "n": 22,
+     "own_cluster": 0.0,
+     "in_noise": 0.36363636363636365,
+     "absorbed": 0.6363636363636364,
+     "clusters": 0
+    },
+    "io_transfer": {
+     "n": 197,
+     "own_cluster": 0.45685279187817257,
+     "in_noise": 0.49238578680203043,
+     "absorbed": 0.05076142131979694,
+     "clusters": 2
+    },
+    "logic_download": {
+     "n": 1288,
+     "own_cluster": 0.9565217391304348,
+     "in_noise": 0.006987577639751553,
+     "absorbed": 0.036490683229813636,
+     "clusters": 1
+    },
+    "polling": {
+     "n": 9002,
+     "own_cluster": 0.713841368584759,
+     "in_noise": 0.282826038658076,
+     "absorbed": 0.0033325927571650205,
+     "clusters": 120
+    },
+    "session_setup": {
+     "n": 230,
+     "own_cluster": 0.9260869565217391,
+     "in_noise": 0.07391304347826087,
+     "absorbed": 1.3877787807814457e-17,
+     "clusters": 2
+    }
+   },
+   "homogeneity_wrt_session": 0.5504323012624185,
+   "completeness_wrt_type": 0.13397392197832605
+  }
+ },
+ "C4_reduction": {
+  "reduce everything (codes too)": {
+   "absorbed_mean": 0.10842647488311286,
+   "absorbed_max": 0.5588507830446672,
+   "auth_absorbed_mean": 0.16287878787878787,
+   "auth_absorbed_max": 0.9090909090909091,
+   "by_mcs": {
+    "5": {
+     "k": 445.3333333333333,
+     "noise": 0.17977443143818472,
+     "absorbed": 0.03130978246444421,
+     "own": 0.6889756445389567,
+     "by_session": 0.6964233997292194,
+     "auth_absorbed": 0.10606060606060612,
+     "exceptions_surfaced": 0.8840579710144928,
+     "writes_surfaced": 0.7967479674796748
+    },
+    "15": {
+     "k": 65.33333333333333,
+     "noise": 0.21097384184593312,
+     "absorbed": 0.0550755368473361,
+     "own": 0.6363187941924807,
+     "by_session": 0.5577919434259003,
+     "auth_absorbed": 0.13636363636363635,
+     "exceptions_surfaced": 0.8675662168915542,
+     "writes_surfaced": 0.6919540229885058
+    },
+    "50": {
+     "k": 8.0,
+     "noise": 0.052052237911099634,
+     "absorbed": 0.05742350174579911,
+     "own": 0.6323590238251073,
+     "by_session": 0.22841562422292874,
+     "auth_absorbed": 0.10606060606060604,
+     "exceptions_surfaced": 0.43924334129231685,
+     "writes_surfaced": 1.0
+    },
+    "150": {
+     "k": 4.666666666666667,
+     "noise": 0.024434440428037246,
+     "absorbed": 0.289897078474872,
+     "own": 0.47334844561351846,
+     "by_session": 0.21057386193253488,
+     "auth_absorbed": 0.30303030303030304,
+     "exceptions_surfaced": 0.0,
+     "writes_surfaced": 0.06169826123962058
+    }
+   }
+  },
+  "program: reduce continuous, keep codes": {
+   "absorbed_mean": 0.011876224639490077,
+   "absorbed_max": 0.1423580786026201,
+   "auth_absorbed_mean": 2.3129646346357427e-18,
+   "auth_absorbed_max": 2.7755575615628914e-17,
+   "by_mcs": {
+    "5": {
+     "k": 405.6666666666667,
+     "noise": 0.1591071267178696,
+     "absorbed": 5.220569042026362e-05,
+     "own": 0.9087526007608028,
+     "by_session": 0.7140747500902265,
+     "auth_absorbed": 9.25185853854297e-18,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "15": {
+     "k": 75.0,
+     "noise": 0.19543936542546195,
+     "absorbed": 7.170190367370803e-18,
+     "own": 0.7101415928337965,
+     "by_session": 0.6168244826776909,
+     "auth_absorbed": 0.0,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "50": {
+     "k": 15.333333333333334,
+     "noise": 0.12708347535653505,
+     "absorbed": 1.1362438767648088e-17,
+     "own": 0.5948620880302319,
+     "by_session": 0.2886606917809234,
+     "auth_absorbed": 0.0,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "150": {
+     "k": 4.666666666666667,
+     "noise": 0.036922799575330144,
+     "absorbed": 0.04745269286754003,
+     "own": 0.49489134684031494,
+     "by_session": 0.20452871777360293,
+     "auth_absorbed": 0.0,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    }
+   }
+  },
+  "no reduction": {
+   "absorbed_mean": 1.3051422605073698e-05,
+   "absorbed_max": 0.0001566170712607652,
+   "auth_absorbed_mean": 2.3129646346357427e-18,
+   "auth_absorbed_max": 2.7755575615628914e-17,
+   "by_mcs": {
+    "5": {
+     "k": 346.3333333333333,
+     "noise": 0.10690637091801751,
+     "absorbed": 5.220569042026394e-05,
+     "own": 0.9274049762578476,
+     "by_session": 0.7634338589894792,
+     "auth_absorbed": 9.25185853854297e-18,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 0.8008130081300813
+    },
+    "15": {
+     "k": 86.0,
+     "noise": 0.1465472769618611,
+     "absorbed": 8.326672684688674e-18,
+     "own": 0.7254497495358504,
+     "by_session": 0.6982701938920904,
+     "auth_absorbed": 0.0,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 0.8008130081300813
+    },
+    "50": {
+     "k": 24.666666666666668,
+     "noise": 0.17389533085472952,
+     "absorbed": 1.772309151289638e-17,
+     "own": 0.671728917275912,
+     "by_session": 0.38662740073108076,
+     "auth_absorbed": 0.0,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "150": {
+     "k": 5.0,
+     "noise": 0.03671904488108259,
+     "absorbed": 4.799401616869167e-18,
+     "own": 0.5463005563581342,
+     "by_session": 0.20482496410723558,
+     "auth_absorbed": 0.0,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    }
+   }
+  }
+ },
+ "C5_strategy": {
+  "joint": {
+   "absorbed_mean": 0.05780252166176112,
+   "absorbed_max": 0.1946008306414398,
+   "by_mcs": {
+    "5": {
+     "absorbed": 5.220569042026756e-05,
+     "noise": 0.15522746509826169,
+     "own": 0.9185606721664207,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 0.8008130081300813
+    },
+    "15": {
+     "absorbed": 0.018759018759018756,
+     "noise": 0.18556060384657946,
+     "own": 0.722935099653285,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 0.8008130081300813
+    },
+    "50": {
+     "absorbed": 0.03608675588371021,
+     "noise": 0.11523538610527913,
+     "own": 0.6891712192079563,
+     "exceptions_surfaced": 0.9761600681140911,
+     "writes_surfaced": 1.0
+    },
+    "150": {
+     "absorbed": 0.17631210631389527,
+     "noise": 0.019463221518302518,
+     "own": 0.5473287499690908,
+     "exceptions_surfaced": 0.2653302978140559,
+     "writes_surfaced": 0.042470850905482506
+    }
+   }
+  },
+  "guarded": {
+   "absorbed_mean": 0.011876224639490077,
+   "absorbed_max": 0.1423580786026201,
+   "by_mcs": {
+    "5": {
+     "absorbed": 5.220569042026362e-05,
+     "noise": 0.1591071267178696,
+     "own": 0.908752600760803,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "15": {
+     "absorbed": 7.170190367370803e-18,
+     "noise": 0.19543936542546195,
+     "own": 0.7101415928337964,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "50": {
+     "absorbed": 1.1362438767648088e-17,
+     "noise": 0.12708347535653505,
+     "own": 0.5948620880302319,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "150": {
+     "absorbed": 0.04745269286754003,
+     "noise": 0.036922799575330144,
+     "own": 0.49489134684031494,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    }
+   }
+  },
+  "stratified": {
+   "absorbed_mean": 1.3051422605069983e-05,
+   "absorbed_max": 0.00015661707126077596,
+   "by_mcs": {
+    "5": {
+     "absorbed": 5.2205690420262356e-05,
+     "noise": 0.1686109799570131,
+     "own": 0.7459923011257444,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "15": {
+     "absorbed": 8.326672684688674e-18,
+     "noise": 0.24932364678585706,
+     "own": 0.4121232002919384,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "50": {
+     "absorbed": 9.25185853854297e-18,
+     "noise": 0.260029785005871,
+     "own": 0.3585056140321405,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    },
+    "150": {
+     "absorbed": 0.0,
+     "noise": 0.4844979147883059,
+     "own": 0.24998667594783644,
+     "exceptions_surfaced": 1.0,
+     "writes_surfaced": 1.0
+    }
+   }
+  }
+ },
+ "C3_any_port": {
+  "port_502": {
+   "sessions": 40,
+   "transactions": 10735
+  },
+  "port_1502": {
+   "sessions": 40,
+   "transactions": 10735
+  }
+ }
+}

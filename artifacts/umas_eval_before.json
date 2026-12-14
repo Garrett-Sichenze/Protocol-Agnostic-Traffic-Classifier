@@ -1,0 +1,187 @@
+{
+ "capture": "142728_162728.pcapng",
+ "model": "classifier_before_umas.joblib",
+ "umas_packets": 123528,
+ "packet_agreement": 0.6851,
+ "mean_agreement_per_subfunction": 0.3844,
+ "subfunctions": {
+  "0x01": {
+   "packets": 14,
+   "rule_label": "session_setup",
+   "agreement": 1.0,
+   "predicted": {
+    "session_setup": 14
+   }
+  },
+  "0x02": {
+   "packets": 86,
+   "rule_label": "session_setup",
+   "agreement": 0.093,
+   "predicted": {
+    "polling": 71,
+    "session_setup": 8,
+    "io_transfer": 7
+   }
+  },
+  "0x03": {
+   "packets": 26,
+   "rule_label": "session_setup",
+   "agreement": 0.1154,
+   "predicted": {
+    "io_transfer": 18,
+    "polling": 5,
+    "session_setup": 3
+   }
+  },
+  "0x04": {
+   "packets": 3004,
+   "rule_label": "polling",
+   "agreement": 0.5263,
+   "predicted": {
+    "polling": 1581,
+    "io_transfer": 1294,
+    "session_setup": 125,
+    "logic_download": 4
+   }
+  },
+  "0x10": {
+   "packets": 14274,
+   "rule_label": "authentication",
+   "agreement": 0.0,
+   "predicted": {
+    "session_setup": 13033,
+    "io_transfer": 1101,
+    "polling": 140
+   }
+  },
+  "0x11": {
+   "packets": 14288,
+   "rule_label": "session_setup",
+   "agreement": 0.9621,
+   "predicted": {
+    "session_setup": 13746,
+    "authentication": 403,
+    "polling": 134,
+    "io_transfer": 5
+   }
+  },
+  "0x12": {
+   "packets": 922,
+   "rule_label": "session_setup",
+   "agreement": 0.9989,
+   "predicted": {
+    "session_setup": 921,
+    "logic_download": 1
+   }
+  },
+  "0x24": {
+   "packets": 16976,
+   "rule_label": "polling",
+   "agreement": 0.8068,
+   "predicted": {
+    "polling": 13697,
+    "io_transfer": 3130,
+    "session_setup": 149
+   }
+  },
+  "0x28": {
+   "packets": 65906,
+   "rule_label": "polling",
+   "agreement": 0.8214,
+   "predicted": {
+    "polling": 54134,
+    "session_setup": 11484,
+    "io_transfer": 276,
+    "authentication": 12
+   }
+  },
+  "0x29": {
+   "packets": 472,
+   "rule_label": "logic_download",
+   "agreement": 0.9788,
+   "predicted": {
+    "logic_download": 462,
+    "polling": 10
+   }
+  },
+  "0x36": {
+   "packets": 8,
+   "rule_label": "logic_download",
+   "agreement": 0.0,
+   "predicted": {
+    "io_transfer": 4,
+    "session_setup": 4
+   }
+  },
+  "0x40": {
+   "packets": 8,
+   "rule_label": "logic_download",
+   "agreement": 0.0,
+   "predicted": {
+    "io_transfer": 4,
+    "session_setup": 4
+   }
+  },
+  "0x41": {
+   "packets": 8,
+   "rule_label": "logic_download",
+   "agreement": 0.0,
+   "predicted": {
+    "io_transfer": 4,
+    "session_setup": 4
+   }
+  },
+  "0x42": {
+   "packets": 8,
+   "rule_label": "logic_download",
+   "agreement": 0.0,
+   "predicted": {
+    "session_setup": 5,
+    "io_transfer": 3
+   }
+  },
+  "0x6D": {
+   "packets": 20,
+   "rule_label": "authentication",
+   "agreement": 0.0,
+   "predicted": {
+    "session_setup": 14,
+    "io_transfer": 6
+   }
+  },
+  "0x72": {
+   "packets": 48,
+   "rule_label": "session_setup",
+   "agreement": 1.0,
+   "predicted": {
+    "session_setup": 48
+   }
+  },
+  "0x74": {
+   "packets": 7444,
+   "rule_label": "polling",
+   "agreement": 0.0013,
+   "predicted": {
+    "session_setup": 7430,
+    "polling": 10,
+    "io_transfer": 4
+   }
+  },
+  "0x80": {
+   "packets": 8,
+   "rule_label": "logic_download",
+   "agreement": 0.0,
+   "predicted": {
+    "session_setup": 8
+   }
+  },
+  "0x81": {
+   "packets": 8,
+   "rule_label": "logic_download",
+   "agreement": 0.0,
+   "predicted": {
+    "session_setup": 8
+   }
+  }
+ }
+}

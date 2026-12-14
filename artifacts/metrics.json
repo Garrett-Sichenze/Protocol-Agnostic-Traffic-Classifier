@@ -1,0 +1,2015 @@
+{
+ "config": {
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "scenarios_per_vendor": 24,
+  "smoothing_alpha": 0.3
+ },
+ "E7_rule_agreement": {
+  "dnp3_scada": {
+   "agreement": 0.9992795389048992,
+   "unlabelled": 0.0,
+   "n": 6940
+  },
+  "mitsubishi_slmp": {
+   "agreement": 0.9999326009301072,
+   "unlabelled": 6.739906989283548e-05,
+   "n": 14837
+  },
+  "omron_fins": {
+   "agreement": 1.0,
+   "unlabelled": 0.0,
+   "n": 9294
+  },
+  "rockwell_enip": {
+   "agreement": 0.9998618784530386,
+   "unlabelled": 0.00013812154696132598,
+   "n": 7240
+  },
+  "schneider_umas": {
+   "agreement": 0.9993872079662964,
+   "unlabelled": 0.00015319800842589047,
+   "n": 13055
+  },
+  "siemens_s7": {
+   "agreement": 0.9998330272165638,
+   "unlabelled": 0.0,
+   "n": 5989
+  },
+  "_sessions_per_rule": {
+   "dnp3": 24,
+   "modbus_umas": 169,
+   "omron_fins": 24,
+   "s7comm": 24,
+   "enip_cip": 24,
+   "slmp_3e": 24,
+   "enip_implicit_io": 8
+  }
+ },
+ "E1_lovo": {
+  "seed_11": {
+   "raw": {
+    "per_vendor": {
+     "dnp3_scada": {
+      "macro_f1": 0.4634574105439169,
+      "accuracy": 0.801729106628242,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.59,
+        "recall": 0.525,
+        "f1": 0.556,
+        "support": 118
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 308
+       },
+       "logic_download": {
+        "precision": 0.725,
+        "recall": 1.0,
+        "f1": 0.84,
+        "support": 461
+       },
+       "polling": {
+        "precision": 0.827,
+        "recall": 0.96,
+        "f1": 0.888,
+        "support": 5238
+       },
+       "io_transfer": {
+        "precision": 0.14,
+        "recall": 0.018,
+        "f1": 0.033,
+        "support": 815
+       }
+      },
+      "n": 6940
+     },
+     "mitsubishi_slmp": {
+      "macro_f1": 0.7152681736689868,
+      "accuracy": 0.9896205432365034,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.943,
+        "recall": 0.206,
+        "f1": 0.338,
+        "support": 160
+       },
+       "authentication": {
+        "precision": 0.571,
+        "recall": 0.25,
+        "f1": 0.348,
+        "support": 16
+       },
+       "logic_download": {
+        "precision": 0.993,
+        "recall": 0.991,
+        "f1": 0.992,
+        "support": 894
+       },
+       "polling": {
+        "precision": 0.995,
+        "recall": 0.999,
+        "f1": 0.997,
+        "support": 13405
+       },
+       "io_transfer": {
+        "precision": 0.819,
+        "recall": 1.0,
+        "f1": 0.9,
+        "support": 362
+       }
+      },
+      "n": 14837
+     },
+     "omron_fins": {
+      "macro_f1": 0.7806946963930625,
+      "accuracy": 0.9978480740262535,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.9,
+        "recall": 0.978,
+        "f1": 0.938,
+        "support": 46
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+       },
+       "logic_download": {
+        "precision": 0.958,
+        "recall": 0.993,
+        "f1": 0.975,
+        "support": 299
+       },
+       "polling": {
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1": 0.999,
+        "support": 8660
+       },
+       "io_transfer": {
+        "precision": 0.996,
+        "recall": 0.986,
+        "f1": 0.991,
+        "support": 285
+       }
+      },
+      "n": 9294
+     },
+     "rockwell_enip": {
+      "macro_f1": 0.5648305863862463,
+      "accuracy": 0.5236187845303868,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.946,
+        "recall": 0.824,
+        "f1": 0.881,
+        "support": 85
+       },
+       "logic_download": {
+        "precision": 0.375,
+        "recall": 1.0,
+        "f1": 0.545,
+        "support": 1133
+       },
+       "polling": {
+        "precision": 0.618,
+        "recall": 0.988,
+        "f1": 0.76,
+        "support": 2483
+       },
+       "io_transfer": {
+        "precision": 0.931,
+        "recall": 0.038,
+        "f1": 0.073,
+        "support": 3539
+       }
+      },
+      "n": 7240
+     },
+     "schneider_umas": {
+      "macro_f1": 0.45258980748626476,
+      "accuracy": 0.6964381463040981,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.278,
+        "recall": 0.764,
+        "f1": 0.408,
+        "support": 740
+       },
+       "authentication": {
+        "precision": 0.033,
+        "recall": 0.04,
+        "f1": 0.036,
+        "support": 348
+       },
+       "logic_download": {
+        "precision": 0.947,
+        "recall": 0.901,
+        "f1": 0.924,
+        "support": 1923
+       },
+       "polling": {
+        "precision": 0.987,
+        "recall": 0.673,
+        "f1": 0.8,
+        "support": 9922
+       },
+       "io_transfer": {
+        "precision": 0.051,
+        "recall": 0.828,
+        "f1": 0.095,
+        "support": 122
+       }
+      },
+      "n": 13055
+     },
+     "siemens_s7": {
+      "macro_f1": 0.7457881416377602,
+      "accuracy": 0.9851394222741693,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.85,
+        "recall": 0.893,
+        "f1": 0.871,
+        "support": 121
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 16
+       },
+       "logic_download": {
+        "precision": 1.0,
+        "recall": 0.963,
+        "f1": 0.981,
+        "support": 1316
+       },
+       "polling": {
+        "precision": 0.994,
+        "recall": 1.0,
+        "f1": 0.997,
+        "support": 4320
+       },
+       "io_transfer": {
+        "precision": 0.82,
+        "recall": 0.949,
+        "f1": 0.88,
+        "support": 216
+       }
+      },
+      "n": 5989
+     }
+    },
+    "macro_f1_mean": 0.6204381360193729,
+    "accuracy_mean": 0.8323990128332756,
+    "pooled_macro_f1": 0.5041019128732048,
+    "pooled_accuracy": 0.8421933571615378,
+    "pooled_per_class": {
+     "session_setup": {
+      "precision": 0.364,
+      "recall": 0.695,
+      "f1": 0.478,
+      "support": 1270
+     },
+     "authentication": {
+      "precision": 0.038,
+      "recall": 0.026,
+      "f1": 0.031,
+      "support": 692
+     },
+     "logic_download": {
+      "precision": 0.726,
+      "recall": 0.959,
+      "f1": 0.826,
+      "support": 6026
+     },
+     "polling": {
+      "precision": 0.936,
+      "recall": 0.92,
+      "f1": 0.928,
+      "support": 44028
+     },
+     "io_transfer": {
+      "precision": 0.341,
+      "recall": 0.206,
+      "f1": 0.257,
+      "support": 5339
+     }
+    },
+    "pooled_confusion": [
+     [
+      883,
+      62,
+      29,
+      170,
+      126
+     ],
+     [
+      345,
+      18,
+      9,
+      295,
+      25
+     ],
+     [
+      34,
+      0,
+      5777,
+      45,
+      170
+     ],
+     [
+      1133,
+      387,
+      175,
+      40527,
+      1806
+     ],
+     [
+      28,
+      4,
+      1966,
+      2242,
+      1099
+     ]
+    ]
+   },
+   "smoothed": {
+    "per_vendor": {
+     "dnp3_scada": {
+      "macro_f1": 0.49440060024420357,
+      "accuracy": 0.8216138328530259,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.73,
+        "recall": 0.551,
+        "f1": 0.628,
+        "support": 118
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 308
+       },
+       "logic_download": {
+        "precision": 0.899,
+        "recall": 1.0,
+        "f1": 0.947,
+        "support": 461
+       },
+       "polling": {
+        "precision": 0.818,
+        "recall": 0.988,
+        "f1": 0.895,
+        "support": 5238
+       },
+       "io_transfer": {
+        "precision": 0.125,
+        "recall": 0.001,
+        "f1": 0.002,
+        "support": 815
+       }
+      },
+      "n": 6940
+     },
+     "mitsubishi_slmp": {
+      "macro_f1": 0.6996373630707702,
+      "accuracy": 0.9898227404461818,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.806,
+        "recall": 0.156,
+        "f1": 0.262,
+        "support": 160
+       },
+       "authentication": {
+        "precision": 1.0,
+        "recall": 0.188,
+        "f1": 0.316,
+        "support": 16
+       },
+       "logic_download": {
+        "precision": 0.993,
+        "recall": 0.998,
+        "f1": 0.996,
+        "support": 894
+       },
+       "polling": {
+        "precision": 0.994,
+        "recall": 1.0,
+        "f1": 0.997,
+        "support": 13405
+       },
+       "io_transfer": {
+        "precision": 0.866,
+        "recall": 1.0,
+        "f1": 0.928,
+        "support": 362
+       }
+      },
+      "n": 14837
+     },
+     "omron_fins": {
+      "macro_f1": 0.7840080486688261,
+      "accuracy": 0.9986012481170647,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.885,
+        "recall": 1.0,
+        "f1": 0.939,
+        "support": 46
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+       },
+       "logic_download": {
+        "precision": 0.977,
+        "recall": 0.993,
+        "f1": 0.985,
+        "support": 299
+       },
+       "polling": {
+        "precision": 1.0,
+        "recall": 0.999,
+        "f1": 1.0,
+        "support": 8660
+       },
+       "io_transfer": {
+        "precision": 1.0,
+        "recall": 0.993,
+        "f1": 0.996,
+        "support": 285
+       }
+      },
+      "n": 9294
+     },
+     "rockwell_enip": {
+      "macro_f1": 0.571544196214755,
+      "accuracy": 0.5269337016574586,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.973,
+        "recall": 0.835,
+        "f1": 0.899,
+        "support": 85
+       },
+       "logic_download": {
+        "precision": 0.346,
+        "recall": 1.0,
+        "f1": 0.514,
+        "support": 1133
+       },
+       "polling": {
+        "precision": 0.664,
+        "recall": 0.994,
+        "f1": 0.796,
+        "support": 2483
+       },
+       "io_transfer": {
+        "precision": 0.954,
+        "recall": 0.041,
+        "f1": 0.078,
+        "support": 3539
+       }
+      },
+      "n": 7240
+     },
+     "schneider_umas": {
+      "macro_f1": 0.47243719231010883,
+      "accuracy": 0.7362696284948296,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.294,
+        "recall": 0.743,
+        "f1": 0.422,
+        "support": 740
+       },
+       "authentication": {
+        "precision": 0.08,
+        "recall": 0.055,
+        "f1": 0.065,
+        "support": 348
+       },
+       "logic_download": {
+        "precision": 0.973,
+        "recall": 0.903,
+        "f1": 0.937,
+        "support": 1923
+       },
+       "polling": {
+        "precision": 0.981,
+        "recall": 0.726,
+        "f1": 0.835,
+        "support": 9922
+       },
+       "io_transfer": {
+        "precision": 0.055,
+        "recall": 0.828,
+        "f1": 0.104,
+        "support": 122
+       }
+      },
+      "n": 13055
+     },
+     "siemens_s7": {
+      "macro_f1": 0.7519044256168961,
+      "accuracy": 0.986642177325096,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.874,
+        "recall": 0.917,
+        "f1": 0.895,
+        "support": 121
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 16
+       },
+       "logic_download": {
+        "precision": 1.0,
+        "recall": 0.968,
+        "f1": 0.984,
+        "support": 1316
+       },
+       "polling": {
+        "precision": 0.995,
+        "recall": 1.0,
+        "f1": 0.997,
+        "support": 4320
+       },
+       "io_transfer": {
+        "precision": 0.829,
+        "recall": 0.944,
+        "f1": 0.883,
+        "support": 216
+       }
+      },
+      "n": 5989
+     }
+    },
+    "macro_f1_mean": 0.6289886376875934,
+    "accuracy_mean": 0.8433138881489426,
+    "pooled_macro_f1": 0.513352078090861,
+    "pooled_accuracy": 0.8544154825211403,
+    "pooled_per_class": {
+     "session_setup": {
+      "precision": 0.388,
+      "recall": 0.683,
+      "f1": 0.495,
+      "support": 1270
+     },
+     "authentication": {
+      "precision": 0.084,
+      "recall": 0.032,
+      "f1": 0.046,
+      "support": 692
+     },
+     "logic_download": {
+      "precision": 0.72,
+      "recall": 0.962,
+      "f1": 0.823,
+      "support": 6026
+     },
+     "polling": {
+      "precision": 0.94,
+      "recall": 0.936,
+      "f1": 0.938,
+      "support": 44028
+     },
+     "io_transfer": {
+      "precision": 0.374,
+      "recall": 0.205,
+      "f1": 0.265,
+      "support": 5339
+     }
+    },
+    "pooled_confusion": [
+     [
+      868,
+      30,
+      17,
+      252,
+      103
+     ],
+     [
+      341,
+      22,
+      14,
+      304,
+      11
+     ],
+     [
+      28,
+      0,
+      5794,
+      31,
+      173
+     ],
+     [
+      983,
+      209,
+      66,
+      41226,
+      1544
+     ],
+     [
+      20,
+      2,
+      2161,
+      2061,
+      1095
+     ]
+    ]
+   },
+   "n_messages": 57355,
+   "class_counts": {
+    "session_setup": 1270,
+    "polling": 44028,
+    "io_transfer": 5339,
+    "logic_download": 6026,
+    "authentication": 692
+   },
+   "by_capture_start": {
+    "saw_session_start": {
+     "n": 33574,
+     "macro_f1": 0.5722314895994927,
+     "accuracy": 0.888365997498064
+    },
+    "mid_session": {
+     "n": 23781,
+     "macro_f1": 0.44347892167863956,
+     "accuracy": 0.8064841680333039
+    }
+   },
+   "abstention": [
+    {
+     "coverage": 1.0,
+     "threshold": 0.26889594356766794,
+     "accuracy": 0.8544154825211403,
+     "macro_f1": 0.513352078090861
+    },
+    {
+     "coverage": 0.8999912823642229,
+     "threshold": 0.7821305388511426,
+     "accuracy": 0.8885294174625622,
+     "macro_f1": 0.548831622802367
+    },
+    {
+     "coverage": 0.8,
+     "threshold": 0.9409487224000941,
+     "accuracy": 0.9216720425420626,
+     "macro_f1": 0.5824177119567564
+    },
+    {
+     "coverage": 0.6999912823642228,
+     "threshold": 0.9881245238848433,
+     "accuracy": 0.9578559330477234,
+     "macro_f1": 0.6367393050623087
+    },
+    {
+     "coverage": 0.6,
+     "threshold": 0.9969906194439283,
+     "accuracy": 0.9863423706157557,
+     "macro_f1": 0.7179993535839844
+    },
+    {
+     "coverage": 0.5000087176357771,
+     "threshold": 0.9991929809322363,
+     "accuracy": 0.9949438594044215,
+     "macro_f1": 0.7630949027568169
+    }
+   ]
+  },
+  "seed_12": {
+   "raw": {
+    "per_vendor": {
+     "dnp3_scada": {
+      "macro_f1": 0.5093523709427006,
+      "accuracy": 0.739413680781759,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.737,
+        "recall": 0.676,
+        "f1": 0.705,
+        "support": 108
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 449
+       },
+       "logic_download": {
+        "precision": 0.823,
+        "recall": 1.0,
+        "f1": 0.903,
+        "support": 413
+       },
+       "polling": {
+        "precision": 0.792,
+        "recall": 0.892,
+        "f1": 0.839,
+        "support": 5478
+       },
+       "io_transfer": {
+        "precision": 0.128,
+        "recall": 0.082,
+        "f1": 0.1,
+        "support": 920
+       }
+      },
+      "n": 7368
+     },
+     "mitsubishi_slmp": {
+      "macro_f1": 0.7024896820009247,
+      "accuracy": 0.9916390597886102,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.818,
+        "recall": 0.18,
+        "f1": 0.295,
+        "support": 100
+       },
+       "authentication": {
+        "precision": 1.0,
+        "recall": 0.188,
+        "f1": 0.316,
+        "support": 16
+       },
+       "logic_download": {
+        "precision": 0.994,
+        "recall": 0.99,
+        "f1": 0.992,
+        "support": 796
+       },
+       "polling": {
+        "precision": 0.996,
+        "recall": 1.0,
+        "f1": 0.998,
+        "support": 11475
+       },
+       "io_transfer": {
+        "precision": 0.843,
+        "recall": 0.993,
+        "f1": 0.912,
+        "support": 291
+       }
+      },
+      "n": 12678
+     },
+     "omron_fins": {
+      "macro_f1": 0.7477015344143639,
+      "accuracy": 0.9924298181053517,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.768,
+        "recall": 0.896,
+        "f1": 0.827,
+        "support": 48
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 10
+       },
+       "logic_download": {
+        "precision": 0.968,
+        "recall": 1.0,
+        "f1": 0.984,
+        "support": 450
+       },
+       "polling": {
+        "precision": 0.999,
+        "recall": 0.994,
+        "f1": 0.997,
+        "support": 8715
+       },
+       "io_transfer": {
+        "precision": 0.88,
+        "recall": 0.99,
+        "f1": 0.931,
+        "support": 288
+       }
+      },
+      "n": 9511
+     },
+     "rockwell_enip": {
+      "macro_f1": 0.5924468968461185,
+      "accuracy": 0.540810502283105,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.938,
+        "recall": 0.822,
+        "f1": 0.876,
+        "support": 73
+       },
+       "logic_download": {
+        "precision": 0.592,
+        "recall": 1.0,
+        "f1": 0.744,
+        "support": 1152
+       },
+       "polling": {
+        "precision": 0.505,
+        "recall": 0.987,
+        "f1": 0.668,
+        "support": 2467
+       },
+       "io_transfer": {
+        "precision": 0.934,
+        "recall": 0.043,
+        "f1": 0.082,
+        "support": 3316
+       }
+      },
+      "n": 7008
+     },
+     "schneider_umas": {
+      "macro_f1": 0.43588979939553285,
+      "accuracy": 0.6418169471063155,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.276,
+        "recall": 0.801,
+        "f1": 0.411,
+        "support": 523
+       },
+       "authentication": {
+        "precision": 0.03,
+        "recall": 0.074,
+        "f1": 0.043,
+        "support": 204
+       },
+       "logic_download": {
+        "precision": 0.987,
+        "recall": 0.899,
+        "f1": 0.941,
+        "support": 2402
+       },
+       "polling": {
+        "precision": 0.983,
+        "recall": 0.582,
+        "f1": 0.731,
+        "support": 10012
+       },
+       "io_transfer": {
+        "precision": 0.028,
+        "recall": 0.777,
+        "f1": 0.054,
+        "support": 112
+       }
+      },
+      "n": 13253
+     },
+     "siemens_s7": {
+      "macro_f1": 0.7226359986075565,
+      "accuracy": 0.9761308629611083,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.785,
+        "recall": 0.863,
+        "f1": 0.822,
+        "support": 131
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 14
+       },
+       "logic_download": {
+        "precision": 1.0,
+        "recall": 0.911,
+        "f1": 0.953,
+        "support": 1163
+       },
+       "polling": {
+        "precision": 0.995,
+        "recall": 1.0,
+        "f1": 0.997,
+        "support": 4425
+       },
+       "io_transfer": {
+        "precision": 0.74,
+        "recall": 0.973,
+        "f1": 0.841,
+        "support": 258
+       }
+      },
+      "n": 5991
+     }
+    },
+    "macro_f1_mean": 0.6184193803678663,
+    "accuracy_mean": 0.8137068118377083,
+    "pooled_macro_f1": 0.5114548481449468,
+    "pooled_accuracy": 0.8171262699564587,
+    "pooled_per_class": {
+     "session_setup": {
+      "precision": 0.382,
+      "recall": 0.739,
+      "f1": 0.503,
+      "support": 983
+     },
+     "authentication": {
+      "precision": 0.034,
+      "recall": 0.026,
+      "f1": 0.03,
+      "support": 693
+     },
+     "logic_download": {
+      "precision": 0.866,
+      "recall": 0.944,
+      "f1": 0.904,
+      "support": 6376
+     },
+     "polling": {
+      "precision": 0.907,
+      "recall": 0.886,
+      "f1": 0.896,
+      "support": 42572
+     },
+     "io_transfer": {
+      "precision": 0.232,
+      "recall": 0.218,
+      "f1": 0.225,
+      "support": 5185
+     }
+    },
+    "pooled_confusion": [
+     [
+      726,
+      82,
+      9,
+      112,
+      54
+     ],
+     [
+      206,
+      18,
+      8,
+      434,
+      27
+     ],
+     [
+      60,
+      0,
+      6022,
+      85,
+      209
+     ],
+     [
+      879,
+      422,
+      111,
+      37708,
+      3452
+     ],
+     [
+      32,
+      5,
+      802,
+      3217,
+      1129
+     ]
+    ]
+   },
+   "smoothed": {
+    "per_vendor": {
+     "dnp3_scada": {
+      "macro_f1": 0.5437230033412342,
+      "accuracy": 0.7958740499457112,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.84,
+        "recall": 0.824,
+        "f1": 0.832,
+        "support": 108
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 449
+       },
+       "logic_download": {
+        "precision": 0.958,
+        "recall": 1.0,
+        "f1": 0.979,
+        "support": 413
+       },
+       "polling": {
+        "precision": 0.797,
+        "recall": 0.976,
+        "f1": 0.878,
+        "support": 5478
+       },
+       "io_transfer": {
+        "precision": 0.128,
+        "recall": 0.017,
+        "f1": 0.031,
+        "support": 920
+       }
+      },
+      "n": 7368
+     },
+     "mitsubishi_slmp": {
+      "macro_f1": 0.6740468630282048,
+      "accuracy": 0.9911657990219277,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.737,
+        "recall": 0.14,
+        "f1": 0.235,
+        "support": 100
+       },
+       "authentication": {
+        "precision": 1.0,
+        "recall": 0.125,
+        "f1": 0.222,
+        "support": 16
+       },
+       "logic_download": {
+        "precision": 0.994,
+        "recall": 0.991,
+        "f1": 0.992,
+        "support": 796
+       },
+       "polling": {
+        "precision": 0.995,
+        "recall": 1.0,
+        "f1": 0.997,
+        "support": 11475
+       },
+       "io_transfer": {
+        "precision": 0.867,
+        "recall": 0.986,
+        "f1": 0.923,
+        "support": 291
+       }
+      },
+      "n": 12678
+     },
+     "omron_fins": {
+      "macro_f1": 0.7563685964731082,
+      "accuracy": 0.9932709494269792,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.804,
+        "recall": 0.938,
+        "f1": 0.865,
+        "support": 48
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 10
+       },
+       "logic_download": {
+        "precision": 0.993,
+        "recall": 1.0,
+        "f1": 0.997,
+        "support": 450
+       },
+       "polling": {
+        "precision": 1.0,
+        "recall": 0.994,
+        "f1": 0.997,
+        "support": 8715
+       },
+       "io_transfer": {
+        "precision": 0.859,
+        "recall": 0.997,
+        "f1": 0.923,
+        "support": 288
+       }
+      },
+      "n": 9511
+     },
+     "rockwell_enip": {
+      "macro_f1": 0.5894280110690255,
+      "accuracy": 0.5416666666666666,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.884,
+        "recall": 0.836,
+        "f1": 0.859,
+        "support": 73
+       },
+       "logic_download": {
+        "precision": 0.596,
+        "recall": 1.0,
+        "f1": 0.747,
+        "support": 1152
+       },
+       "polling": {
+        "precision": 0.504,
+        "recall": 0.988,
+        "f1": 0.668,
+        "support": 2467
+       },
+       "io_transfer": {
+        "precision": 0.954,
+        "recall": 0.044,
+        "f1": 0.084,
+        "support": 3316
+       }
+      },
+      "n": 7008
+     },
+     "schneider_umas": {
+      "macro_f1": 0.44185668187664395,
+      "accuracy": 0.6479287708443371,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.29,
+        "recall": 0.866,
+        "f1": 0.435,
+        "support": 523
+       },
+       "authentication": {
+        "precision": 0.035,
+        "recall": 0.059,
+        "f1": 0.044,
+        "support": 204
+       },
+       "logic_download": {
+        "precision": 0.984,
+        "recall": 0.903,
+        "f1": 0.942,
+        "support": 2402
+       },
+       "polling": {
+        "precision": 0.986,
+        "recall": 0.585,
+        "f1": 0.735,
+        "support": 10012
+       },
+       "io_transfer": {
+        "precision": 0.028,
+        "recall": 0.804,
+        "f1": 0.054,
+        "support": 112
+       }
+      },
+      "n": 13253
+     },
+     "siemens_s7": {
+      "macro_f1": 0.7445700104690293,
+      "accuracy": 0.9829744616925388,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.855,
+        "recall": 0.901,
+        "f1": 0.877,
+        "support": 131
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 14
+       },
+       "logic_download": {
+        "precision": 1.0,
+        "recall": 0.94,
+        "f1": 0.969,
+        "support": 1163
+       },
+       "polling": {
+        "precision": 0.996,
+        "recall": 1.0,
+        "f1": 0.998,
+        "support": 4425
+       },
+       "io_transfer": {
+        "precision": 0.796,
+        "recall": 0.981,
+        "f1": 0.878,
+        "support": 258
+       }
+      },
+      "n": 5991
+     }
+    },
+    "macro_f1_mean": 0.6249988610428744,
+    "accuracy_mean": 0.82548011626636,
+    "pooled_macro_f1": 0.5195458582968434,
+    "pooled_accuracy": 0.826909638230393,
+    "pooled_per_class": {
+     "session_setup": {
+      "precision": 0.4,
+      "recall": 0.793,
+      "f1": 0.532,
+      "support": 983
+     },
+     "authentication": {
+      "precision": 0.038,
+      "recall": 0.02,
+      "f1": 0.026,
+      "support": 693
+     },
+     "logic_download": {
+      "precision": 0.878,
+      "recall": 0.952,
+      "f1": 0.913,
+      "support": 6376
+     },
+     "polling": {
+      "precision": 0.907,
+      "recall": 0.898,
+      "f1": 0.902,
+      "support": 42572
+     },
+     "io_transfer": {
+      "precision": 0.242,
+      "recall": 0.208,
+      "f1": 0.224,
+      "support": 5185
+     }
+    },
+    "pooled_confusion": [
+     [
+      780,
+      40,
+      8,
+      113,
+      42
+     ],
+     [
+      215,
+      14,
+      10,
+      442,
+      12
+     ],
+     [
+      40,
+      0,
+      6067,
+      62,
+      207
+     ],
+     [
+      887,
+      312,
+      50,
+      38210,
+      3113
+     ],
+     [
+      27,
+      3,
+      774,
+      3303,
+      1078
+     ]
+    ]
+   },
+   "n_messages": 55809,
+   "class_counts": {
+    "session_setup": 983,
+    "authentication": 693,
+    "polling": 42572,
+    "io_transfer": 5185,
+    "logic_download": 6376
+   },
+   "by_capture_start": {
+    "saw_session_start": {
+     "n": 29134,
+     "macro_f1": 0.5528864393083355,
+     "accuracy": 0.8432415734193726
+    },
+    "mid_session": {
+     "n": 26675,
+     "macro_f1": 0.44751966844716834,
+     "accuracy": 0.8090721649484536
+    }
+   },
+   "abstention": [
+    {
+     "coverage": 1.0,
+     "threshold": 0.2930618862386236,
+     "accuracy": 0.826909638230393,
+     "macro_f1": 0.5195458582968434
+    },
+    {
+     "coverage": 0.8999982081743088,
+     "threshold": 0.7367378733362188,
+     "accuracy": 0.8583658517161743,
+     "macro_f1": 0.5427644729345563
+    },
+    {
+     "coverage": 0.7999964163486176,
+     "threshold": 0.9355502331314355,
+     "accuracy": 0.8941474231191345,
+     "macro_f1": 0.5852411667988581
+    },
+    {
+     "coverage": 0.6999946245229264,
+     "threshold": 0.9905532930936906,
+     "accuracy": 0.9145036604720217,
+     "macro_f1": 0.6049049771831122
+    },
+    {
+     "coverage": 0.5999928326972352,
+     "threshold": 0.9979062954227121,
+     "accuracy": 0.9367776616395401,
+     "macro_f1": 0.6278999084638498
+    },
+    {
+     "coverage": 0.500008959128456,
+     "threshold": 0.9992754840960897,
+     "accuracy": 0.9563519082601685,
+     "macro_f1": 0.6389194533231415
+    }
+   ]
+  },
+  "seed_13": {
+   "raw": {
+    "per_vendor": {
+     "dnp3_scada": {
+      "macro_f1": 0.4916851117459805,
+      "accuracy": 0.7581255916692963,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.552,
+        "recall": 0.831,
+        "f1": 0.663,
+        "support": 83
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+       },
+       "logic_download": {
+        "precision": 0.772,
+        "recall": 0.996,
+        "f1": 0.869,
+        "support": 448
+       },
+       "polling": {
+        "precision": 0.812,
+        "recall": 0.896,
+        "f1": 0.852,
+        "support": 4739
+       },
+       "io_transfer": {
+        "precision": 0.107,
+        "recall": 0.056,
+        "f1": 0.073,
+        "support": 768
+       }
+      },
+      "n": 6338
+     },
+     "mitsubishi_slmp": {
+      "macro_f1": 0.6663054958078065,
+      "accuracy": 0.994704134017833,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.548,
+        "recall": 0.202,
+        "f1": 0.296,
+        "support": 84
+       },
+       "authentication": {
+        "precision": 0.5,
+        "recall": 0.071,
+        "f1": 0.125,
+        "support": 14
+       },
+       "logic_download": {
+        "precision": 0.993,
+        "recall": 0.994,
+        "f1": 0.993,
+        "support": 989
+       },
+       "polling": {
+        "precision": 0.999,
+        "recall": 0.999,
+        "f1": 0.999,
+        "support": 17068
+       },
+       "io_transfer": {
+        "precision": 0.853,
+        "recall": 0.994,
+        "f1": 0.918,
+        "support": 350
+       }
+      },
+      "n": 18505
+     },
+     "omron_fins": {
+      "macro_f1": 0.7761143865029243,
+      "accuracy": 0.9975845410628019,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.85,
+        "recall": 1.0,
+        "f1": 0.919,
+        "support": 34
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+       },
+       "logic_download": {
+        "precision": 0.966,
+        "recall": 1.0,
+        "f1": 0.983,
+        "support": 393
+       },
+       "polling": {
+        "precision": 0.999,
+        "recall": 0.999,
+        "f1": 0.999,
+        "support": 10417
+       },
+       "io_transfer": {
+        "precision": 0.997,
+        "recall": 0.964,
+        "f1": 0.98,
+        "support": 330
+       }
+      },
+      "n": 11178
+     },
+     "rockwell_enip": {
+      "macro_f1": 0.6389709911889434,
+      "accuracy": 0.6319537758667025,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.94,
+        "recall": 0.829,
+        "f1": 0.881,
+        "support": 76
+       },
+       "logic_download": {
+        "precision": 0.528,
+        "recall": 1.0,
+        "f1": 0.691,
+        "support": 1375
+       },
+       "polling": {
+        "precision": 0.668,
+        "recall": 0.987,
+        "f1": 0.797,
+        "support": 2994
+       },
+       "io_transfer": {
+        "precision": 0.951,
+        "recall": 0.103,
+        "f1": 0.187,
+        "support": 2997
+       }
+      },
+      "n": 7442
+     },
+     "schneider_umas": {
+      "macro_f1": 0.45278742388378124,
+      "accuracy": 0.7167786077459042,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.235,
+        "recall": 0.912,
+        "f1": 0.373,
+        "support": 639
+       },
+       "authentication": {
+        "precision": 0.057,
+        "recall": 0.053,
+        "f1": 0.055,
+        "support": 246
+       },
+       "logic_download": {
+        "precision": 0.976,
+        "recall": 0.881,
+        "f1": 0.926,
+        "support": 1644
+       },
+       "polling": {
+        "precision": 0.991,
+        "recall": 0.698,
+        "f1": 0.819,
+        "support": 13260
+       },
+       "io_transfer": {
+        "precision": 0.048,
+        "recall": 0.803,
+        "f1": 0.09,
+        "support": 142
+       }
+      },
+      "n": 15931
+     },
+     "siemens_s7": {
+      "macro_f1": 0.796024377424565,
+      "accuracy": 0.9894132424188049,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.81,
+        "recall": 0.933,
+        "f1": 0.867,
+        "support": 105
+       },
+       "authentication": {
+        "precision": 0.5,
+        "recall": 0.111,
+        "f1": 0.182,
+        "support": 18
+       },
+       "logic_download": {
+        "precision": 1.0,
+        "recall": 0.971,
+        "f1": 0.986,
+        "support": 1155
+       },
+       "polling": {
+        "precision": 0.996,
+        "recall": 1.0,
+        "f1": 0.998,
+        "support": 4094
+       },
+       "io_transfer": {
+        "precision": 0.912,
+        "recall": 0.985,
+        "f1": 0.947,
+        "support": 201
+       }
+      },
+      "n": 5573
+     }
+    },
+    "macro_f1_mean": 0.6369812977590003,
+    "accuracy_mean": 0.8480933154635572,
+    "pooled_macro_f1": 0.5177635220073473,
+    "pooled_accuracy": 0.8619606877337725,
+    "pooled_per_class": {
+     "session_setup": {
+      "precision": 0.301,
+      "recall": 0.846,
+      "f1": 0.444,
+      "support": 1021
+     },
+     "authentication": {
+      "precision": 0.061,
+      "recall": 0.027,
+      "f1": 0.038,
+      "support": 582
+     },
+     "logic_download": {
+      "precision": 0.803,
+      "recall": 0.961,
+      "f1": 0.875,
+      "support": 6004
+     },
+     "polling": {
+      "precision": 0.949,
+      "recall": 0.913,
+      "f1": 0.931,
+      "support": 52572
+     },
+     "io_transfer": {
+      "precision": 0.328,
+      "recall": 0.278,
+      "f1": 0.301,
+      "support": 4788
+     }
+    },
+    "pooled_confusion": [
+     [
+      864,
+      23,
+      11,
+      52,
+      71
+     ],
+     [
+      243,
+      16,
+      12,
+      292,
+      19
+     ],
+     [
+      45,
+      2,
+      5768,
+      78,
+      111
+     ],
+     [
+      1677,
+      216,
+      129,
+      48020,
+      2530
+     ],
+     [
+      39,
+      4,
+      1263,
+      2151,
+      1331
+     ]
+    ]
+   },
+   "smoothed": {
+    "per_vendor": {
+     "dnp3_scada": {
+      "macro_f1": 0.5360152108580014,
+      "accuracy": 0.8187125276112338,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.775,
+        "recall": 0.831,
+        "f1": 0.802,
+        "support": 83
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+       },
+       "logic_download": {
+        "precision": 0.965,
+        "recall": 0.998,
+        "f1": 0.981,
+        "support": 448
+       },
+       "polling": {
+        "precision": 0.814,
+        "recall": 0.986,
+        "f1": 0.891,
+        "support": 4739
+       },
+       "io_transfer": {
+        "precision": 0.043,
+        "recall": 0.003,
+        "f1": 0.005,
+        "support": 768
+       }
+      },
+      "n": 6338
+     },
+     "mitsubishi_slmp": {
+      "macro_f1": 0.6409909607250198,
+      "accuracy": 0.9948122129154283,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.552,
+        "recall": 0.19,
+        "f1": 0.283,
+        "support": 84
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 14
+       },
+       "logic_download": {
+        "precision": 0.992,
+        "recall": 0.995,
+        "f1": 0.993,
+        "support": 989
+       },
+       "polling": {
+        "precision": 0.999,
+        "recall": 1.0,
+        "f1": 0.999,
+        "support": 17068
+       },
+       "io_transfer": {
+        "precision": 0.872,
+        "recall": 0.994,
+        "f1": 0.929,
+        "support": 350
+       }
+      },
+      "n": 18505
+     },
+     "omron_fins": {
+      "macro_f1": 0.7785716092046995,
+      "accuracy": 0.997405618178565,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.872,
+        "recall": 1.0,
+        "f1": 0.932,
+        "support": 34
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+       },
+       "logic_download": {
+        "precision": 0.966,
+        "recall": 1.0,
+        "f1": 0.983,
+        "support": 393
+       },
+       "polling": {
+        "precision": 0.999,
+        "recall": 0.999,
+        "f1": 0.999,
+        "support": 10417
+       },
+       "io_transfer": {
+        "precision": 1.0,
+        "recall": 0.961,
+        "f1": 0.98,
+        "support": 330
+       }
+      },
+      "n": 11178
+     },
+     "rockwell_enip": {
+      "macro_f1": 0.6485184338832798,
+      "accuracy": 0.6332975006718624,
+      "per_class": {
+       "session_setup": {
+        "precision": 1.0,
+        "recall": 0.842,
+        "f1": 0.914,
+        "support": 76
+       },
+       "logic_download": {
+        "precision": 0.529,
+        "recall": 1.0,
+        "f1": 0.692,
+        "support": 1375
+       },
+       "polling": {
+        "precision": 0.668,
+        "recall": 0.987,
+        "f1": 0.797,
+        "support": 2994
+       },
+       "io_transfer": {
+        "precision": 0.949,
+        "recall": 0.106,
+        "f1": 0.191,
+        "support": 2997
+       }
+      },
+      "n": 7442
+     },
+     "schneider_umas": {
+      "macro_f1": 0.4673490449628339,
+      "accuracy": 0.7541899441340782,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.245,
+        "recall": 0.911,
+        "f1": 0.386,
+        "support": 639
+       },
+       "authentication": {
+        "precision": 0.062,
+        "recall": 0.053,
+        "f1": 0.057,
+        "support": 246
+       },
+       "logic_download": {
+        "precision": 0.975,
+        "recall": 0.885,
+        "f1": 0.928,
+        "support": 1644
+       },
+       "polling": {
+        "precision": 0.99,
+        "recall": 0.742,
+        "f1": 0.849,
+        "support": 13260
+       },
+       "io_transfer": {
+        "precision": 0.063,
+        "recall": 0.845,
+        "f1": 0.117,
+        "support": 142
+       }
+      },
+      "n": 15931
+     },
+     "siemens_s7": {
+      "macro_f1": 0.7696599264801776,
+      "accuracy": 0.9919253543872241,
+      "per_class": {
+       "session_setup": {
+        "precision": 0.824,
+        "recall": 0.981,
+        "f1": 0.896,
+        "support": 105
+       },
+       "authentication": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 18
+       },
+       "logic_download": {
+        "precision": 1.0,
+        "recall": 0.98,
+        "f1": 0.99,
+        "support": 1155
+       },
+       "polling": {
+        "precision": 0.998,
+        "recall": 1.0,
+        "f1": 0.999,
+        "support": 4094
+       },
+       "io_transfer": {
+        "precision": 0.939,
+        "recall": 0.99,
+        "f1": 0.964,
+        "support": 201
+       }
+      },
+      "n": 5573
+     }
+    },
+    "macro_f1_mean": 0.6401841976856687,
+    "accuracy_mean": 0.8650571929830653,
+    "pooled_macro_f1": 0.5291794753280522,
+    "pooled_accuracy": 0.8774146874567088,
+    "pooled_per_class": {
+     "session_setup": {
+      "precision": 0.319,
+      "recall": 0.85,
+      "f1": 0.464,
+      "support": 1021
+     },
+     "authentication": {
+      "precision": 0.057,
+      "recall": 0.022,
+      "f1": 0.032,
+      "support": 582
+     },
+     "logic_download": {
+      "precision": 0.817,
+      "recall": 0.964,
+      "f1": 0.884,
+      "support": 6004
+     },
+     "polling": {
+      "precision": 0.948,
+      "recall": 0.933,
+      "f1": 0.94,
+      "support": 52572
+     },
+     "io_transfer": {
+      "precision": 0.404,
+      "recall": 0.272,
+      "f1": 0.326,
+      "support": 4788
+     }
+    },
+    "pooled_confusion": [
+     [
+      868,
+      19,
+      12,
+      64,
+      58
+     ],
+     [
+      249,
+      13,
+      13,
+      295,
+      12
+     ],
+     [
+      27,
+      3,
+      5786,
+      76,
+      112
+     ],
+     [
+      1555,
+      192,
+      55,
+      49032,
+      1738
+     ],
+     [
+      22,
+      3,
+      1220,
+      2239,
+      1304
+     ]
+    ]
+   },
+   "n_messages": 64967,
+   "class_counts": {
+    "session_setup": 1021,
+    "authentication": 582,
+    "polling": 52572,
+    "io_transfer": 4788,
+    "logic_download": 6004
+   },
+   "by_capture_start": {
+    "saw_session_start": {
+     "n": 41398,
+     "macro_f1": 0.551864538127703,
+     "accuracy": 0.8884728730856564
+    },
+    "mid_session": {
+     "n": 23569,
+     "macro_f1": 0.5245307305635212,
+     "accuracy": 0.8579914294200008
+    }
+   },
+   "abstention": [
+    {
+     "coverage": 1.0,
+     "threshold": 0.2524214071726052,
+     "accuracy": 0.8774146874567088,
+     "macro_f1": 0.5291794753280522
+    },
+    {
+     "coverage": 0.8999953822709992,
+     "threshold": 0.7653803928901227,
+     "accuracy": 0.9047032666324611,
+     "macro_f1": 0.5623123032363909
+    },
+    {
+     "coverage": 0.7999907645419982,
+     "threshold": 0.944783490316507,
+     "accuracy": 0.9299828757239336,
+     "macro_f1": 0.598506033991068
+    },
+    {
+     "coverage": 0.7000015392430002,
+     "threshold": 0.991500980066156,
+     "accuracy": 0.9498207885304659,
+     "macro_f1": 0.6338186750036614
+    },
+    {
+     "coverage": 0.5999969215139994,
+     "threshold": 0.9975521021969299,
+     "accuracy": 0.959569009748589,
+     "macro_f1": 0.6662095395065017
+    },
+    {
+     "coverage": 0.5000076962150014,
+     "threshold": 0.9992577245058059,
+     "accuracy": 0.9750646472109347,
+     "macro_f1": 0.6817705335614533
+    }
+   ]
+  }
+ },
+ "E1_summary": {
+  "smoothed_macro_f1_mean": 0.6313905654720454,
+  "smoothed_macro_f1_sd": 0.0064278329707629115,
+  "raw_macro_f1_mean": 0.6252796047154131,
+  "raw_macro_f1_sd": 0.008315289478219174,
+  "per_vendor_mean": {
+   "dnp3_scada": 0.5247129381478131,
+   "mitsubishi_slmp": 0.6715583956079983,
+   "omron_fins": 0.772982751448878,
+   "rockwell_enip": 0.6031635470556868,
+   "schneider_umas": 0.4605476397165289,
+   "siemens_s7": 0.7553781208553675
+  },
+  "per_vendor_sd": {
+   "dnp3_scada": 0.021663808346765755,
+   "mitsubishi_slmp": 0.02400686678988577,
+   "omron_fins": 0.011955788770325153,
+   "rockwell_enip": 0.03289130612378984,
+   "schneider_umas": 0.013378745321993953,
+   "siemens_s7": 0.010533308765339087
+  },
+  "pooled_accuracy_mean": 0.8529132694027474
+ }
+}
